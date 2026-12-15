@@ -1,6 +1,8 @@
-# How much does the stress reference matter?
+# When benchmark accuracy depends on the reference simulation
 
 **Geo-FNO Elasticity · 64 geometries · 15 December 2026**
+
+Neural operators are commonly evaluated against numerical simulations treated as ground truth. But what happens when we refine those simulations? On the Geo-FNO Elasticity dataset, a 17.18% error advantage between two trained models shrinks to just 0.48%, without changing a single prediction.
 
 Two LinearNO checkpoints made predictions at the same 972 locations on each geometry. We kept every prediction fixed and changed which numerical solution it was scored against.
 
